@@ -1,0 +1,10 @@
+
+/* src/components/Footer.css */
+
+.footer {
+  background-color: #282c34; /* Mesma cor do header para consistência */
+  padding: 20px;
+  color: white;
+  text-align: center;
+  margin-top: 40px; /* Empurra o rodapé para baixo, separando do último conteúdo */
+}

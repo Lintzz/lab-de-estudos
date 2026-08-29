@@ -1,0 +1,45 @@
+body {
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+div.titulo {
+    height: 32px;
+    width: 1000px;
+    padding: 10px;
+    background-color: #DDEEFF;
+    border: 1px solid #AABBFF;
+}
+
+div.nometorneio {
+    font-size: 28px;
+    width: 650px;
+    float: left;
+}
+
+div.dettitulo {
+    font-size: 14px;
+    width: 340px;
+    height: 20px;
+    float: right;
+    text-align: right;
+    font-weight: bold;
+}
+
+div.separador {
+    width: 1000px;
+    font-size: 20px;
+    text-align: center;
+    margin: 20px 0px 0px 0px;
+    padding: 0px 10px 0px 10px;
+}
+
+div.tabclassifica {
+    width: 1000px;
+    padding: 10px;
+    border: 1px solid #AABBFF;
+}
+
+#jogos {
+    font-family: Helvetica, sans-serif;
+    border-collapse: collapse;
+    margin: 0

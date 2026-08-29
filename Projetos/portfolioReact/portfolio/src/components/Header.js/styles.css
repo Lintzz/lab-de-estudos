@@ -1,0 +1,11 @@
+.header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+}
+
+.header nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}

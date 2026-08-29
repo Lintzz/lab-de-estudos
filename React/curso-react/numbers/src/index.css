@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+
+}
+
+h2.green {
+  color: green;
+}
+
+h2.red {
+  color: red;
+}

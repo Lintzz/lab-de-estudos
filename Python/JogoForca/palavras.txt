@@ -1,0 +1,10 @@
+abacate
+banana
+carro
+loja
+mesa
+livro
+aviao
+computador
+cadeira
+volante

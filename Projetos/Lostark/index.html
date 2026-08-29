@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" type="text/css" href="fontawesome/css/all.min.css">
+    <title>LostArk</title>
+</head>
+<body>
+    <div class="main">
+        <div id="mudarOpacity">
+            <div class="logo">
+                <img src="img/LA_LOGO-white.png">
+                <button class="BtnGear" id="myBtn"></button>
+            </div>
+            <div class="conteudos_main">
+                <div class="tableas">
+                    <div class="tableble">
+                        <table class="table" id="testetabela">
+                            <thead>
+                                <tr>
+                                    <th class="testesdaadasdsa">
+                                        <h2 class="texto_conteudos">Class</h2>
+                                    </th>
+                                    <th class="conteudo_um">
+                                        <h2 class="texto_conteudos">Ivory Tower</h2>
+                                    </th>
+                                    <th class="conteudo_dois">
+                                        <h2 class="texto_conteudos">Thaemine</h2>
+                                    </th>
+                                    <th class="conteudo_tres">
+                                        <h2 class="texto_conteudos">Echidna</h2>
+                                    </th>
+                                </tr>
+                            </thead>
+                        </table>
+                    </div>
+                    <div class="tabledois">
+                        <table class="table tabeladois" id="weekses">
+                            <thead>
+                                <tr>
+                                    <th >
+                                        <h2 class="texto_conteudos" >Weekly</h2>
+                                    </th>
+                                    <th>
+                                        <h2 class="texto_conteudos" >Challenge</h2>
+                                    </th>
+                                    <th>
+                                        <h2 class="texto_conteudos" >Rowen</h2>
+                                    </th>
+                                </tr>
+                            </thead>
+                        </table>
+                    </div>
+                </div>
+                <div class="perfil">
+                    <div class="itens">
+                        <div class="itens_itens">
+                            <div class="iten_fundo elmo">
+                                <img src="img/se_item_01_53.png">
+                            </div>
+                            <div class="iten_fundo ombro">
+                                <img src="img/se_item_01_60.png">
+                            </div>
+                            <div class="iten_fundo peito">
+                                <img src="img/se_item_01_58.png">
+                            </div>
+                            <div class="iten_fundo calca">
+                                <img src="img/se_item_01_59.png">
+                            </div>
+                            <div class="iten_fundo luva">
+                                <img src="img/se_item_01_61.png">
+                            </div>
+                            <div class="iten_fundo arma">
+                                <img src="img/se_item_01_125.png">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="personagem_foto" >
+                       <img id="personagem_fotoId">
+                    </div>
+                    <div class="acessorios">
+                        <div class="acessorios_acessorios">
+                            <div class="iten_fundo colar">
+                                <img src="img/acc_213.png">
+                            </div>
+                            <div class="iten_fundo brinco">
+                                <img src="img/acc_113.png">
+                            </div>
+                            <div class="iten_fundo brinco">
+                                <img src="img/acc_113.png">
+                            </div>
+                            <div class="iten_fundo anel">
+                                <img src="img/acc_20.png">
+                            </div>
+                            <div class="iten_fundo anel">
+                                <img src="img/acc_20.png">
+                            </div>
+                            <div class="iten_fundo bracelete">
+                                <img src="img/acc_304.png">
+                            </div>
+                            <div class="iten_fundo pedra">
+                                <img src="img/ability_257.png">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="informacoes">
+                        <div class="nicklogo">
+                            <h1 id="PerfilNick"></h1>
+                            <img id="ImagemPerfil" >
+                        </div>
+                        <div class="b_stats">
+                            <h2>Basic Stats</h2>
+                            <div class="atkp status_all">
+                                <p class="amarelin">Atk. Power</p>
+                                <p id="PerfilAtk"></p>
+                            </div>
+                            <div class="maxhp status_all">
+                                <p class="amarelin">Max HP</p>
+                                <p id="PerfilHp"></p>
+                            </div>
+                        </div>
+                        <div class="c_stats">
+                            <h2>Combat Stats</h2>
+                            <div class="status_um status_all">
+                                <p id="CmbStatusUm" class="amarelin">StatusUm</p>
+                                <p id="PerfilStatusUm"></p>
+                            </div>
+                            <div class="status_dois status_all">
+                                <p id="CmbStatusDois" class="amarelin">StatusDois</p>
+                                <p id="PerfilStatusDois"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="troca_perfil" id="trocaPerfil">
+                    <!-- <button id="b1"class="btn button" ></button>
+                    <button id="b2" class="btn button"></button>
+                    <button id="b3" class="btn button"></button>
+                    <button id="b4" class="btn button"></button>
+                    <button id="b5" class="btn button"></button>
+                    <button id="b6" class="btn button"></button> -->
+                </div>
+
+            </div>
+        </div>
+ 
+        <div id="myModal" class="modal">
+            <span class="close">&times;</span>
+            <form id="form-ToDo" enctype="multipart/form-data" method="post"> 
+                <div class="todolistCreate">
+
+                    <div class="select-menu">
+                        <div class="select-btn">
+                            <span class="sBtn-text">Class</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </div>
+                        <ul class="options" id="optionsId">
+                            <!-- <li class="option">
+                                <img src="icones/Deathblade.png" class="option-img">
+                                <span class="option-text">Deathblade</span>
+                            </li>
+                            <li class="option">
+                                <img src="icones/Reaper.png" class="option-img">
+                                <span class="option-text">Reaper</span>
+                            </li> -->
+                        </ul>
+                    </div>
+
+                    <div class="toDoNickItemLevel">
+                        <div class="ToDoLabel">
+                            <span for="">Nick:</span>
+                            <input type="text" id="ToDoNick" placeholder="">
+                        </div>
+                        <div class="ToDoLabel">
+                            <span for="">G.Score:</span>
+                            <input type="text" id="ToDoLvl" placeholder="">
+                        </div>
+                    </div>
+                    <div class="toDoBasicStats">
+                        <div class="ToDoLabel">
+                            <span for="">Atk.P:</span>
+                            <input type="text" id="ToDoAtkPower" placeholder="">
+                        </div>
+                        <div class="ToDoLabel">
+                            <span for="">MaxHp:</span>
+                            <input type="text" id="ToDoMaxHp" placeholder="">
+                        </div>
+                    </div>
+                    <div class="toDoCombatStatus">
+                        <div class="statusFlex">
+                            <div class="statusFlex_Border"> 
+                                <select id="select_ToDoStatusUm">
+                                    <option>Crit</option>
+                                    <option>Spec</option>
+                                    <option>Swift</option>
+                                </select>
+                            </div>
+                            <input type="text" id="ToDoStatusUm" placeholder="">
+                        </div>
+                        <div class="statusFlex">
+                            <div class="statusFlex_Border">
+                                <select id="select_ToDoStatusDois">
+                                    <option>Crit</option>
+                                    <option>Spec</option>
+                                    <option>Swift</option>
+                                </select>
+                            </div>
+                            <input type="text" id="ToDoStatusDois" placeholder="">
+                        </div>
+                    </div>
+                    <div >
+                        <label  class="Imagem-label" for="file">Imagem perfil</label>
+                        <input type="file" id="file" name="file">
+                    </div>
+          
+                    <button type="submit">Enviar</button>
+                </div>
+            </form> 
+
+            <!-- <div class="ToDo-Lista" id="RemoverTeste">
+                <div class="ToDo" >
+                    <img src="icones/Deathblade.png" class="option-img ToDoImg"> 
+
+                    <div class="ToDoClass">
+                        <div class="ToDoLabel">
+                            <span>Class:</span>
+                            <p class="ToDoP">Paladin</p>
+                        </div>
+                    </div>
+
+                    <div class="NickELevel">
+                        <div class="ToDoLabel ToDoLabel_List NickELevelNick">
+                            <span>Nick:</span>
+                            <p class="ToDoP" >Lintz</p>
+                        </div>
+                        <div class="ToDoLabel">
+                            <span>G.Score:</span>
+                            <p class="ToDoP">1630</p>
+                        </div>
+                    </div>
+
+                    <div class="AtkEMaxHp">
+                        <div class="ToDoLabel ToDoLabel_List"">
+                            <span>Atk.P:</span>
+                            <p class="ToDoP" >63494</p>
+                        </div>
+                        <div class="ToDoLabel">
+                            <span>MaxHp:</span>
+                            <p class="ToDoP" >198822</p>
+                        </div>
+                    </div>
+
+                    <div class="StatusPricipalESecundario">
+                        <div class="ToDoLabel ToDoLabel_List">
+                            <span>txt6</span>
+                            <p class="ToDoP" >645</p>
+                        </div>
+                        <div class="ToDoLabel">
+                            <span>text7</span>
+                            <p class="ToDoP" >1788</p>
+                        </div>
+                    </div>
+
+                    <div class="PreFoto">
+                        <img src="img/image 2.png" class="PrevFotoPerfil"> 
+                    </div>
+
+                    <div class="BtnEditarRemover">
+                        <button class="remove-todo" type="submit">Apagar</button>
+                    </div>
+
+                </div>
+            </div> -->
+
+        </div> 
+        
+    </div>
+    
+    <script src="scripts.js"></script>
+</body>
+</html>

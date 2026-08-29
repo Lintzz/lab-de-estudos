@@ -1,0 +1,67 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.calc {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #eee;
+  border: 3px solid #bbb;
+  width: 225px;
+  border-radius: 5px;
+}
+
+.div_nome {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 225px;
+  padding: 5px;
+}
+
+.div_display {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 225px;
+}
+
+.display {
+  width: 225px;
+  background-color: #8a8;
+  text-align: right;
+  padding: 5px;
+  font-family: monospace;
+  font-size: larger;
+}
+
+.div_teclas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 225px;
+  flex-wrap: wrap;
+}
+
+.tecla {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #aaa;
+  border: 3px solid #888;
+  border-radius: 10px;
+  font-weight: bold;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  margin: 2px;
+}
+
+.teclaOp {
+  background-color: #f44 !important;
+  border-color: #800 !important;
+}

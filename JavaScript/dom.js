@@ -1,0 +1,11 @@
+// addEventListener
+// createElement
+// removeAttribute
+// setAttribute
+// .value
+// appendChild
+// .innerHtml
+// target
+// parentNode
+// dataset
+// .checked

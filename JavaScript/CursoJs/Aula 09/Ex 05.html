@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex 05</title>
+    <style>
+        body {
+            background-color: rgb(252, 161, 161);
+            color: white;
+            font: normal 18pt arial;
+        }
+    </style>
+</head>
+<body>
+    <h1>DOM</h1>
+    <p>aaaa</p>
+    <p>bbbb</p>
+    <div>Clique em mim</div>
+
+    <script>
+        var corpo = window.document.body
+        var p1 = document.getElementsByTagName('p')[0]
+        window.document.write(p1.innerText)
+        p1.style.color = 'black'
+
+    </script>
+</body>
+</html>

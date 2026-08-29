@@ -1,0 +1,31 @@
+/* src/components/ProjectsSection.css */
+
+.projetos-section {
+  padding: 50px 20px;
+}
+
+.projetos-section h2 {
+  font-size: 2.5em;
+  margin-bottom: 40px; /* Mais espaço para os cards que virão abaixo */
+  color: #333;
+}
+
+.projetos-card {
+  background-color: #fff;
+  border: 1px solid #ddd; /* Borda sutil */
+  border-radius: 8px; /* Bordas arredondadas */
+  padding: 25px; /* Espaçamento interno do card */
+  margin-bottom: 25px; /* Espaço entre os cards */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05); /* Sombra leve para dar profundidade */
+  text-align: left; /* Alinha o texto do card à esquerda */
+  transition: transform 0.2s; /* Adiciona uma animação suave */
+}
+
+.projetos-card:hover {
+  transform: translateY(-5px); /* Eleva o card um pouco ao passar o mouse */
+}
+
+.projetos-card h3 {
+  margin-top: 0;
+  color: #007bff; /* Uma cor de destaque para o título do projeto */
+}

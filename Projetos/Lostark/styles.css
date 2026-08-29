@@ -1,0 +1,698 @@
+@import url(https://db.onlinewebfonts.com/c/a37922cddbb831f8955c2b9f177ce02b?family=Monarcha+W01+Regular);
+@import url(https://db.onlinewebfonts.com/c/7b5dda914fd821e1e0685063d7035df1?family=VendomeICG);
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0; 
+}
+
+body{
+    background-color: #101112 ;
+}
+
+.main {
+    width: 100%;
+    height: 100vh;
+    background: url('./img/smoke-bg_1.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50%;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+#mudarOpacity{
+    opacity: 1;
+}
+
+.logo {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.AdiconarNicks_div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+
+.conteudos_main{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+/*---------------------------------------- Tabelas --------------------------*/
+
+table td, table th{
+    border: 3px solid #1A1A1A;
+}
+
+table{
+    border-collapse: collapse;
+    color: #a8a8a8;
+    background: #101112;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+table tr{
+   height: 75px; 
+}
+
+tbody td{
+    text-align: center;
+}
+
+.tabledois th{
+    height: 0px;
+}
+
+.tableas{
+    height: 760px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logoenomealinhado{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+}
+
+.testeeeesad{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+thead th{
+    width: 252px;
+    height: 96px;
+    flex-shrink: 0;
+
+}
+
+.texto_conteudos{
+    text-align: left;
+    padding-left: 10px;
+    color: #a8a8a8;
+    font-family: "VendomeICG";
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.conteudo_um { 
+    background: url('./img/image-_1_.png') 120px 0px / 50% 100% no-repeat, url('./img/raidthing2.png') 127.61px 0px / 49.504% 100% no-repeat , linear-gradient(180deg, rgba(0, 0, 0, 0.00) 0%, rgba(69, 35, 22, 0.40) 85%);
+}
+
+.conteudo_dois { 
+    background: url('./img/image.png') 120px 0px / 50% 100% no-repeat, url("./img/raidthing2.png") 127.61px 0px / 49.504% 100% no-repeat , linear-gradient(180deg, rgba(0, 0, 0, 0.00) 0%, rgba(31, 36, 86, 0.40) 85%);
+}
+
+.conteudo_tres {
+    background: url('./img/image-_3_.png') 120px 0px / 50% 100% no-repeat, url("./img/raidthing2.png") 127.61px 0px / 49.504% 100% no-repeat , linear-gradient(180deg, rgba(0, 0, 0, 0.00) 0%, rgba(157, 44, 93, 0.40) 85%);
+}
+
+.arrumar_img img{
+    margin-left: 12px;
+    width: 45px;
+    
+}
+
+/* ---------------------------------------------CHECK BOX ------------------*/
+.checkbox-wrapper-31:hover .check {
+    stroke-dashoffset: 0;
+}
+
+.checkbox-wrapper-31 {
+    position: relative;
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+}
+.checkbox-wrapper-31 .background {
+    fill: #1A1A1A;
+    transition: ease all 0.6s;
+    -webkit-transition: ease all 0.6s;
+}
+.checkbox-wrapper-31 .stroke {
+    fill: none;
+    stroke: #fff;
+    stroke-miterlimit: 10;
+    stroke-width: 2px;
+    stroke-dashoffset: 100;
+    stroke-dasharray: 100;
+    transition: ease all 0.6s;
+    -webkit-transition: ease all 0.6s;
+}
+.checkbox-wrapper-31 .check {
+    fill: none;
+    stroke: #fff;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 2px;
+    stroke-dashoffset: 22;
+    stroke-dasharray: 22;
+    transition: ease all 0.6s;
+    -webkit-transition: ease all 0.6s;
+}
+
+.checkbox-wrapper-31 input[type=checkbox] {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    margin: 0;
+    opacity: 0;
+    -appearance: none;
+}
+
+.checkbox-wrapper-31 input[type=checkbox]:hover {
+    cursor: pointer;
+}
+
+.checkbox-wrapper-31 input[type=checkbox]:checked + svg .background {
+    fill: #1A1A1A;
+}
+.checkbox-wrapper-31 input[type=checkbox]:checked + svg .stroke {
+    stroke-dashoffset: 0;
+}
+.checkbox-wrapper-31 input[type=checkbox]:checked + svg .check {
+    stroke-dashoffset: 0;
+}
+
+
+/* ----------------------------------------------Perfil-------------------- */
+.perfil{
+    width: 710px;
+    height: 460px;
+    flex-shrink: 0;
+    border: 3px solid #1A1A1A;
+    background: #101112;
+    display: flex;
+    margin-top: 40px;
+}
+
+.itens{
+    display: flex;
+}
+
+.itens_itens {
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+    margin-left: 15px;
+    gap: 6px;
+}
+
+.iten_fundo {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+    border: 2px solid #151B22;
+    background: linear-gradient(135deg, #413728 8.78%, #D4C193 92.52%);   
+}
+
+.iten_fundo img {
+   width: 100%;
+   height: 100%;
+}
+
+.personagem_foto{
+    width: 310px;
+    height: auto;
+    margin-left: 10px;
+    display: flex;
+    align-items: end;
+}
+
+.acessorios_acessorios{
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+    margin-left: 10px;
+    gap: 6px;
+}
+
+
+.informacoes {
+    width: 255px;
+    height: 340px;
+    margin: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.informacoes img {
+    width: 114px;
+    height: 94px;
+    flex-shrink: 0;
+    
+}
+
+.nicklogo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.nicklogo h1{
+    color: #a8a8a8;
+    font-family: "VendomeICG";
+    font-size: 34px;
+    font-weight: 400;
+}
+
+.nicklogo img{
+    width: 110px;
+    height: 100px;
+}
+
+.b_stats{
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+}
+
+.b_stats h2{
+    text-align: center;
+    color: #a8a8a8;
+    font-family: "VendomeICG";
+    font-size: 24px;
+    font-weight: 300;
+}
+
+.c_stats{
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+}
+
+.c_stats h2{
+    text-align: center;
+    color: #a8a8a8;
+    font-family: "VendomeICG";
+    font-size: 24px;
+    font-weight: 300;
+}
+
+.status_all {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 10px;
+    font-family: "VendomeICG";
+    color: white;
+}
+
+.amarelin {
+    color: #F0C600;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+}
+
+.weekly {
+    margin-top: 25px;
+    margin-left: 215px;
+    
+}
+
+.troca_perfil {
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    margin-top: 75px;
+    margin-right: 10px;
+    gap: 20px;
+}
+
+
+.button {
+    width: 50px;
+    height: 50px;
+    background-color: #101112;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border: 2px solid #1A1A1A;
+}
+
+.button:hover{
+    background-color: #6b6868;
+}
+
+.button1 {
+    background-image: url("img/class0.png");
+}
+.button2 {
+    background-image: url("img/class1.png");
+}
+.button3 {
+    background-image: url("img/class2.png");
+}
+.button4 {
+    background-image: url("img/class3.png");
+}
+.button5 {
+    background-image: url("img/class4.png");
+}
+.button6 {
+    background-image: url("img/class5.png");
+}
+
+
+/* Modal */
+.BtnGear{
+    position: absolute;
+    margin-left: 1780px;
+    width: 50px;
+    height: 50px;
+    background-color: transparent;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border: none;
+    background-image: url("img/gear.png");
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    width: 1300px;
+    height: 80vh; 
+    background-color: #101112;
+    align-self: center;
+    top: 10%;
+    border-style: solid;
+    border-color: #474747;
+    
+}
+
+/*---------------------------------- Criacao do pesonagem------------------- */
+.todolistCreate {
+    width: 90%;
+    background-color:rgb(12, 12, 12);
+    border-style: solid;
+    border-color: #474747;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    gap: 10px;
+    padding: 20px;
+    left: 45px;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+
+.todolistCreate input{
+    height: 25px;
+    width: 130px;
+    background-color: #101112;
+    border: 2px;
+    border-style: solid;
+    border-color: #474747;
+    color: white;
+    padding-left: 5px;
+}
+
+.todolistCreate input::placeholder{
+   color: #7e7e7e;
+   font-family: "Poppins", sans-serif;
+}
+
+.todolistCreate button{
+    height: 29px;
+    width: 60px;
+    background: #101112;
+    border: 2px;
+    border-style: solid;
+    color: #7e7e7e;
+    border-color: #474747;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.todolistCreate button:hover{
+    background: #474747;
+    color: #101112;
+}
+
+.toDoNickItemLevel, .toDoBasicStats, .toDoCombatStatus, .BtnEditarRemover {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.statusFlex{
+    display: flex;
+}
+
+.statusFlex_Border select{
+    height: 29px;
+    width: 60px;
+    background: #101112;
+    border-top: 2px;
+    border-left: 2px;
+    border-bottom: 2px;
+    border-right: 1px;
+    border-style: solid;
+    color: #7e7e7e;
+    border-color: #474747;
+}
+
+.ToDoLabel{
+    display: flex;
+}
+
+.ToDoLabel span{
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    height: 25px;
+    width: 60px;
+    background: #101112;
+    border-top: 2px;
+    border-left: 2px;
+    border-bottom: 2px;
+    border-right: 1px;
+    border-style: solid;
+    color: #7e7e7e;
+    border-color: #474747;
+    padding-left: 5px;
+    align-content: center;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    position: relative;
+    right: 6px;
+}
+
+.close:hover,
+.close:focus {
+  color: #474747;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+#file{
+    display: none;
+}
+
+.Imagem-label{
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    background: #101112;
+    border: 2px;
+    border-style: solid;
+    color: #7e7e7e;
+    border-color: #474747;
+    padding: 2px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.Imagem-label:hover{
+    background: #474747;
+    color: #101112;
+}
+
+/* --------------------------------Personagens criados -------------------*/
+
+.ToDo {
+    background-color: rgb(12, 12, 12);
+    color: #7e7e7e;
+    height: 50px;
+    width: 90%;
+    display: flex;
+    align-items: center;
+    padding: 15px 21px;
+    margin-bottom: 10px;
+    margin-left: 45px;
+    border: 2px;
+    border-style: solid;
+    border-color: #5e5d5d;
+    font-family: "Poppins", sans-serif;
+    border-radius: 10px;
+    justify-content: space-around;
+    
+}
+
+.BtnEditarRemover button{
+    height: 29px;
+    width: 60px;
+    background: #101112;
+    border: 2px;
+    border-style: solid;
+    color: #7e7e7e;
+    border-color: #474747;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.BtnEditarRemover button:hover{
+    background: #474747;
+    color: #101112;
+}
+
+.ToDoP{
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    height: 25px;
+    width: 107px;
+    background: #101112;
+    border: 2px;
+    border-style: solid;
+    color: #7e7e7e;
+    border-color: #474747;
+    padding-left: 5px;
+    align-content: center;
+}
+
+.PrevFotoPerfil{
+    width: 45px;
+    height: 65px;
+    border: 2px;
+    border-style: solid;
+    border-color: #474747;
+}
+
+ .ToDoImg{
+    position: absolute;
+    margin-right: 1160px;
+}
+
+.PreFoto{
+    margin-top: 7px;
+}
+
+/* --------------------------------------Select Class----------------------- */
+.option-img{
+    width: 20px;
+}
+
+.select-menu .select-btn {
+    display: flex;
+    height: 5px;
+    background: #101112;
+    padding: 10px;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    align-items: center;
+    cursor: pointer;
+    justify-content: space-between;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.01);
+    color: #7e7e7e;
+    border: 2px;
+    border-style: solid;
+    border-color: #474747;
+}
+
+.select-btn i {
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.select-menu.active .select-btn i{
+    transform: rotate(-180deg);
+    
+}
+
+.select-menu{
+    width: 170px;
+}
+
+.select-menu .options{
+    position: absolute;
+    display: none;
+}
+
+.select-menu.active .options{
+    display: block;
+    
+}
+
+.options {
+    width: 166px;
+    max-height: 135px;
+    overflow-x: hidden;
+    border-left: 2px;
+    border-top: 0px;
+    border-right: 2px;
+    border-bottom: 2px;
+    border-style: solid;
+    border-color: #474747;
+}
+
+::-webkit-scrollbar{
+    width: 5px;
+}
+
+::-webkit-scrollbar-track{
+    background: #2e2e2e;
+}
+
+::-webkit-scrollbar-thumb{
+    background: rgb(129, 129, 129);
+}
+
+.options .option{
+    display: flex;
+    height: 27px;
+    cursor: pointer;
+    padding: 0 12px;
+    align-items: center;
+    background: #101112;
+    
+}
+
+.options .option:hover{
+    background: #161616;
+}
+
+.option img {
+    margin-right: 10px;
+} 
+
+.option .option-text{
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #7e7e7e;
+}
+

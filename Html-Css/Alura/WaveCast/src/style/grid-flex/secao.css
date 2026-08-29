@@ -1,0 +1,99 @@
+.secao {
+    display: grid;
+    align-items: end;
+    row-gap: 2rem;
+}
+
+.secao-horizontal, .secao-vertical {
+    grid-template-rows: 70px auto;
+}
+
+.secao-horizontal .secao__cartoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(80%/2, max(350px, 80%/3)), 1fr));
+    gap: 1.25rem;
+}
+
+.secao-vertical {
+    grid-template-columns: 1fr auto;
+}
+
+.secao-vertical .secao__cartoes {
+    display: grid;
+    grid-auto-flow: column;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    grid-column: 1/3;
+    column-gap: 1.25rem;
+}
+
+.secao-vertical .secao__cartoes .cartao a {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.secao-vertical .secao__cartoes .cartao__titulo {
+    flex-grow: 1;
+}
+
+
+
+/*Posicionamento de colunas e linhas do container principal */
+
+.secao-player {
+    padding: 16px;
+    width: 100vw;
+    display: grid;
+    grid-template-columns: 204px 1fr 164px;
+    grid-template-rows: auto;
+    column-gap: 1.25rem;
+}
+
+.player_descricao {
+    grid-area: 1 / 1 / 2 / 2;
+    display: grid;  /* Grid para área de descrição do conteúdo */ 
+    grid-template-columns: 56px auto; /* Colunas para área de descrição do conteúdo */
+    grid-template-rows: auto auto; /* Linhas para área de descrição do conteúdo */
+    row-gap: .4rem;
+    column-gap: 0.6rem;
+}
+
+.player_temporizador {
+    grid-area: 1 / 2 / 2 / 3;
+}
+
+.player_volume {
+    grid-area: 1 / 3 / 2 / 4;
+}
+
+/* Área descrição do conteúdo */
+
+.player_descricao img {
+    grid-area: 1 / 1 / 3 / 2;
+    align-self: center;
+}
+
+.player_descricao h3 {
+    grid-area: 1 / 2 / 2 / 3;
+    align-self: end;
+}
+
+.player_descricao span {
+    grid-area: 2 / 2 / 3 / 3;
+}
+
+/* Área botões de player e volume */
+
+.player_volume, .player_temporizador-cronometro {
+    display: flex;
+    align-items: center;
+    column-gap: .5rem;
+}
+
+.player_temporizador-botoes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}

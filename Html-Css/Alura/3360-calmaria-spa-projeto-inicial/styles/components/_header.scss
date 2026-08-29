@@ -1,0 +1,72 @@
+@use '../abstract/variaveis';
+@use '../abstract/mixins';
+
+header{
+    background: variaveis.$gradiente-primario;
+    padding: 2rem;
+    nav{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.6rem;
+        .linha{
+            border-top: 1px solid black;
+            width: 80%;
+        }
+        ul{
+            display: inline-flex;
+            gap: 2rem;
+            li {
+                list-style-type: none;
+            }
+            a {
+                text-decoration: none;
+                @include mixins.ff-fs-color(variaveis.$ft-textos, 1rem, variaveis.$cor-primaria );
+                font-weight: 500;
+                &:hover{
+                    color: black;
+                    font-weight: 700;
+                }
+            }
+        }
+       
+    }
+    #home {
+        max-width: 1040px;
+        @include mixins.margem-central(80%);
+        display: flex;
+        justify-content: space-between;
+        .textos-home{
+            max-width: 464px;
+            h1{
+                font-size: 42px;
+                color: variaveis.$cor-primaria;
+                margin-bottom: 2rem;
+                font-family: variaveis.$ft-titulos;
+                span{
+                    color: variaveis.$cor-secundaria;
+                }
+            }
+            button {
+                width: 280px;
+                padding: 24px;
+                border-radius: 40px;
+                @include mixins.ff-fs-color(variaveis.$ft-textos, 1.3rem, white);
+                background: variaveis.$cor-terciaria;
+                font-weight: 600;
+                border: none;
+                transition: .3s background-color;
+                &:hover{
+                    background-color: variaveis.$cor-secundaria;
+                }
+            }
+
+        }
+        .img-home{
+            max-width: 474px;
+            img{
+                width: 100%;
+            }
+        }
+    }
+}
